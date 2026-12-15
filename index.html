@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Huellas | Biblioteca de componentes UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <span>Huellas · Rescate animal</span>
+      </div>
+      <nav aria-label="Componentes">
+        <a href="#identidad">Identidad</a>
+        <a href="#controles">Controles</a>
+        <a href="#rescates">Rescates</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="titulo">
+      <p class="eyebrow">Design system / Versión 1.0</p>
+      <h1 id="titulo">Una interfaz que cuida.</h1>
+      <p>Biblioteca de componentes reutilizables para gestionar rescates y adopciones animales con claridad, coherencia y accesibilidad.</p>
+    </section>
+
+    <section id="identidad" aria-labelledby="titulo-identidad">
+      <div class="section-title">
+        <h2 id="titulo-identidad">01 · Identidad visual</h2>
+        <p>Paleta corporativa y colores semánticos.</p>
+      </div>
+      <div class="card palette">
+        <div class="swatch">
+          <span class="swatch-color" style="--swatch: var(--primary)"></span>
+          <div><strong>Primario</strong>#24594D</div>
+        </div>
+        <div class="swatch">
+          <span class="swatch-color" style="--swatch: var(--secondary)"></span>
+          <div><strong>Secundario</strong>#E4EEE8</div>
+        </div>
+        <div class="swatch">
+          <span class="swatch-color" style="--swatch: var(--success)"></span>
+          <div><strong>Éxito</strong>#216343</div>
+        </div>
+        <div class="swatch">
+          <span class="swatch-color" style="--swatch: var(--error)"></span>
+          <div><strong>Error</strong>#A32D40</div>
+        </div>
+        <div class="swatch">
+          <span class="swatch-color" style="--swatch: var(--warning)"></span>
+          <div><strong>Advertencia</strong>#805310</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="controles" aria-labelledby="titulo-controles">
+      <div class="section-title">
+        <h2 id="titulo-controles">02 · Controles y formularios</h2>
+        <p>Interactúa con los controles para comprobar sus estados.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Botones y alertas</h3>
+          <p class="muted">Variantes de acción</p>
+          <div class="actions">
+            <button type="submit" form="demo" class="btn btn-primary">Guardar</button>
+            <button type="reset" form="demo" class="btn btn-secondary">Cancelar</button>
+            <button type="reset" form="demo" class="btn btn-danger">Limpiar</button>
+          </div>
+          <p class="muted" style="margin-top: 1.5rem">Prioridad del caso</p>
+          <div class="actions">
+            <span class="badge high">Alta</span>
+            <span class="badge medium">Media</span>
+            <span class="badge low">Baja</span>
+          </div>
+        </article>
+        <form id="demo" class="card form-grid" action="#demo" method="get">
+          <h3>Registro de prueba</h3>
+          <div class="field">
+            <label for="animal">Nombre del animal</label>
+            <input id="animal" name="animal" placeholder="Ej. Luna" required maxlength="60">
+          </div>
+          <div class="field">
+            <label for="urgencia">Nivel de urgencia</label>
+            <select id="urgencia" name="urgencia" required>
+              <option value="">Selecciona una opción</option>
+              <option value="alta">Alta</option>
+              <option value="media">Media</option>
+              <option value="baja">Baja</option>
+            </select>
+          </div>
+          <small class="muted">Guardar valida y envía una prueba local; no almacena datos.</small>
+        </form>
+      </div>
+    </section>
+
+    <section id="rescates" aria-labelledby="titulo-rescates">
+      <div class="section-title">
+        <h2 id="titulo-rescates">03 · Tarjetas de rescate</h2>
+        <p>Una misma estructura para distintos casos de demostración.</p>
+      </div>
+      <div class="grid">
+        <article class="card animal-card">
+          <div class="animal-avatar" aria-hidden="true">L</div>
+          <div class="card-heading"><h3>Luna</h3><span class="badge high">Alta</span></div>
+          <p class="muted">Canina · 2 años</p>
+          <p>En observación veterinaria.</p>
+        </article>
+        <article class="card animal-card">
+          <div class="animal-avatar" aria-hidden="true">M</div>
+          <div class="card-heading"><h3>Milo</h3><span class="badge medium">Media</span></div>
+          <p class="muted">Felino · 1 año</p>
+          <p>En recuperación y seguimiento.</p>
+        </article>
+        <article class="card animal-card">
+          <div class="animal-avatar" aria-hidden="true">N</div>
+          <div class="card-heading"><h3>Nala</h3><span class="badge low">Baja</span></div>
+          <p class="muted">Canina · 3 años</p>
+          <p>Disponible para adopción.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="container">Huellas UI · Actividad 5 · HTML5 y CSS3 puro</footer>
+</body>
+</html>
